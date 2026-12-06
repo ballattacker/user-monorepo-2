@@ -52,6 +52,14 @@ local M = {
       },
     },
   },
+
+  {
+    "lmgraf/wsl-clipboard.nvim",
+    lazy = false,
+    opts = {
+      mode = "sync", -- options: "system", "sync", "focus"
+    },
+  },
 }
 
 return M
